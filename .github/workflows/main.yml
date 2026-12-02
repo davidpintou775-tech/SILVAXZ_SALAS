@@ -1,0 +1,13 @@
+name: SILVAXZ SALAS
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Iniciar bot
+        run: echo "SILVAXZ SALAS iniciado"
